@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E3A8A;
+  --color-primary-light: #3B82F6;
+  --color-primary-dark: #172554;
+  --color-accent-cyan: #22D3EE;
+  --color-accent-purple: #A855F7;
+  --color-dark-bg: #020617;
+  --color-dark-card: #0F172A;
+
+  --background-image-tech-gradient: linear-gradient(135deg, #1E3A8A 0%, #22D3EE 100%);
+}
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 bg-white dark:bg-dark-bg dark:text-slate-100;
+  }
+}
